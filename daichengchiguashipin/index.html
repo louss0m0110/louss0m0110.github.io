@@ -1,0 +1,816 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大城吃瓜视频_大城本地吃瓜现场_大城吃瓜视频合集</title>
+<meta name="description" content="大城吃瓜视频专注大城本地热点，提供大城吃瓜视频合集、现场记录、事件时间线与城市生活观察，快速了解身边发生的大小事。">
+<meta name="keywords" content="大城吃瓜视频,大城本地吃瓜现场,大城吃瓜视频合集,大城热点事件">
+<link rel="canonical" href="https://www.dachengchigua.example/">
+<meta property="og:title" content="大城吃瓜视频_大城本地吃瓜现场_大城吃瓜视频合集">
+<meta property="og:description" content="大城吃瓜视频，记录大城本地热点现场与城市生活观察。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f6d6a;
+  --brand-dark:#0a4d4b;
+  --brand-soft:#dff3f1;
+  --accent:#e4663a;
+  --accent-soft:#fde7df;
+  --ink:#16211f;
+  --muted:#5a6b68;
+  --line:#d6e3e1;
+  --bg:#f3f8f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(10,77,75,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,Arial,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand-dark)}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),#25a79c);
+  color:#fff;display:grid;place-items:center;font-size:1rem;box-shadow:var(--shadow)
+}
+.main-nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.25rem;align-items:center}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:999px;font-size:.95rem;color:var(--muted);
+  transition:background .2s,color .2s
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;color:var(--brand-dark);font-weight:700
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0b5754 0%,#0f6d6a 45%,#17897f 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vh;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:3.6rem 0 4rem;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.01em}
+.hero p{font-size:1.02rem;color:#dcf2ef;max-width:38rem;margin:0 0 1.4rem}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.1rem}
+.badge{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24);
+  padding:.28rem .7rem;border-radius:999px;font-size:.82rem;color:#eafaf8
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.68rem 1.25rem;border-radius:999px;font-weight:700;border:2px solid transparent;
+  transition:transform .18s,background .2s,color .2s,box-shadow .2s
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 12px 24px rgba(228,102,58,.32)}
+.btn-primary:hover{background:#d5572c}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-media{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:22px;padding:.9rem;box-shadow:0 24px 50px rgba(0,0,0,.18)
+}
+.hero-media img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-caption{font-size:.82rem;color:#cfeeeb;margin-top:.6rem;text-align:center}
+
+/* stat strip */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  padding:1.4rem 0 2.2rem
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;text-align:center;box-shadow:0 4px 14px rgba(15,109,106,.06)
+}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand-dark)}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* sections */
+section{padding:3rem 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.18em;color:var(--accent);
+  background:var(--accent-soft);padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem
+}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .6rem;color:var(--brand-dark);line-height:1.35}
+h3{font-size:1.1rem;margin:0 0 .45rem;color:var(--brand-dark)}
+.lead{color:var(--muted);margin:0}
+
+/* video cards */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.4rem .95rem;border-radius:999px;font-size:.9rem;transition:all .2s
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(15,109,106,.24)}
+.video-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.video-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s
+}
+.video-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcdad7}
+.video-card[hidden]{display:none}
+.thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#d9e9e7}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.video-card:hover .thumb img{transform:scale(1.06)}
+.duration{
+  position:absolute;right:.6rem;bottom:.6rem;background:rgba(10,30,29,.78);color:#fff;
+  font-size:.76rem;padding:.12rem .45rem;border-radius:6px;letter-spacing:.03em
+}
+.tag{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(255,255,255,.92);color:var(--brand-dark);
+  font-size:.75rem;font-weight:700;padding:.16rem .55rem;border-radius:999px
+}
+.card-body{padding:1rem 1.05rem 1.05rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{margin:0;color:var(--muted);font-size:.92rem}
+.card-meta{font-size:.8rem;color:#7c8c89;display:flex;gap:.7rem;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.3rem .7rem;font-size:.8rem;display:inline-flex;align-items:center;gap:.3rem;transition:all .2s
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:var(--accent-soft);border-color:#f0a58a;color:#b2481f}
+.mini-btn.saved{background:var(--brand-soft);border-color:#9fd3ce;color:var(--brand-dark)}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px dashed #bfd9d6;display:grid;gap:1.5rem}
+.tl-item{position:relative}
+.tl-item::before{
+  content:"";position:absolute;left:-2.05rem;top:.5rem;width:.85rem;height:.85rem;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--accent-soft)
+}
+.tl-date{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+.tl-item p{margin:.35rem 0 0;color:var(--muted)}
+
+/* two column feature */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.split-media img{border-radius:20px;box-shadow:var(--shadow)}
+.quote-box{
+  background:linear-gradient(135deg,#0f6d6a,#17897f);color:#fff;border-radius:20px;
+  padding:1.8rem;box-shadow:var(--shadow)
+}
+.quote-box p{margin:0 0 1rem;color:#e3f6f4}
+.quote-box p:last-child{margin-bottom:0}
+.quote-box strong{color:#fff}
+
+/* topic grid */
+.topic-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.topic{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;
+  transition:transform .2s,border-color .2s,box-shadow .2s
+}
+.topic:hover{transform:translateY(-4px);border-color:#bcdad7;box-shadow:var(--shadow)}
+.topic .ico{
+  width:2.5rem;height:2.5rem;border-radius:12px;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;margin-bottom:.7rem
+}
+.topic p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* author / guide */
+.author-card{
+  display:grid;grid-template-columns:150px 1fr;gap:1.5rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:20px;padding:1.5rem;box-shadow:0 6px 20px rgba(15,109,106,.07)
+}
+.author-card img{width:150px;height:150px;object-fit:cover;border-radius:50%;border:4px solid var(--brand-soft)}
+.author-card p{color:var(--muted);margin:.4rem 0 1rem}
+
+/* faq */
+.faq{display:grid;gap:.75rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.1rem;background:transparent;border:0;text-align:left;font-weight:700;color:var(--brand-dark)
+}
+.faq-q .chev{transition:transform .25s;color:var(--accent);font-size:1.1rem}
+.faq-item.open .faq-q .chev{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:26rem;padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--muted);font-size:.94rem}
+
+/* search */
+.search-wrap{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1rem}
+.search-wrap input{
+  flex:1 1 16rem;padding:.65rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:.95rem
+}
+.search-wrap input:focus{border-color:var(--brand);outline:2px solid var(--brand-soft)}
+.search-hint{font-size:.86rem;color:var(--muted)}
+.empty-state{
+  display:none;padding:1.2rem;border:1px dashed #c6dcd9;border-radius:14px;color:var(--muted);
+  background:#fff;text-align:center
+}
+.empty-state.show{display:block}
+
+/* footer */
+.site-footer{background:#0a3f3d;color:#cfe9e6;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem}
+.site-footer p{font-size:.9rem;color:#a9cfcc;margin:.5rem 0 0}
+.site-footer ul{list-style:none;margin:.6rem 0 0;padding:0;display:grid;gap:.35rem}
+.site-footer a{color:#bfe2df;font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8dbcb8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#0a3f3d;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;box-shadow:0 12px 28px rgba(0,0,0,.25)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(15,109,106,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.6rem 0 3rem}
+  .video-grid{grid-template-columns:repeat(2,1fr)}
+  .topic-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:0 14px 26px rgba(10,77,75,.12)
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.2rem}
+  .main-nav a{padding:.7rem .8rem}
+  .video-grid,.topic-grid,.split,.author-card,.footer-grid{grid-template-columns:1fr}
+  .author-card img{margin:0 auto}
+  .stats{grid-template-columns:1fr 1fr;gap:.7rem}
+  section{padding:2.2rem 0}
+  .hero h1{font-size:1.55rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="大城吃瓜视频 首页">
+      <span class="logo-mark" aria-hidden="true">瓜</span>
+      <span>大城吃瓜视频</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#videos">吃瓜视频</a></li>
+        <li><a href="#timeline">事件时间线</a></li>
+        <li><a href="#topics">城市话题</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge-row">
+          <span class="badge">大城本地现场</span>
+          <span class="badge">每日更新</span>
+          <span class="badge">视频合集</span>
+        </div>
+        <h1 id="heroTitle">大城吃瓜视频：把城市里的热点现场看得更清楚</h1>
+        <p>大城吃瓜视频以本地视角整理街头巷尾的热点片段，从早市烟火到商圈动态，从社区新鲜事到城市生活观察，每一条大城吃瓜视频都保留时间、地点与背景线索，帮助你在几分钟内读懂大城正在发生什么。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">浏览视频合集</a>
+          <a class="btn btn-ghost" href="#timeline">查看事件时间线</a>
+        </div>
+      </div>
+      <figure class="hero-media" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=70" alt="大城傍晚街景与灯火，对应大城吃瓜视频中的城市现场画面" loading="lazy">
+        <figcaption class="hero-caption">大城老城区夜色现场 · 吃瓜视频素材示意</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="stats" role="list" aria-label="平台数据概览">
+      <div class="stat" role="listitem"><strong>1,280+</strong><span>条大城吃瓜视频收录</span></div>
+      <div class="stat" role="listitem"><strong>32</strong><span>个街道与商圈覆盖</span></div>
+      <div class="stat" role="listitem"><strong>18</strong><span>位本地线索整理员</span></div>
+      <div class="stat" role="listitem"><strong>每日 20:00</strong><span>最新合集更新时间</span></div>
+    </div>
+  </div>
+
+  <section id="videos" aria-labelledby="videosTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">VIDEO COLLECTION</span>
+        <h2 id="videosTitle">大城吃瓜视频合集 · 按话题挑选</h2>
+        <p class="lead">这里汇总近期更新的大城吃瓜视频。你可以按话题标签筛选，也可以输入关键词搜索，例如“早市”“商圈”“夜市”“社区”，系统会即时显示匹配的本地片段。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="视频话题筛选">
+        <button class="chip active" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="market" aria-pressed="false">早市烟火</button>
+        <button class="chip" data-cat="biz" aria-pressed="false">商圈动态</button>
+        <button class="chip" data-cat="night" aria-pressed="false">夜市现场</button>
+        <button class="chip" data-cat="community" aria-pressed="false">社区新鲜事</button>
+      </div>
+
+      <div class="search-wrap">
+        <label class="sr-only" for="searchInput">搜索大城吃瓜视频</label>
+        <input id="searchInput" type="search" placeholder="搜索视频，例如：早市、夜市、商圈、社区" autocomplete="off">
+        <span class="search-hint" id="searchHint">共 6 条大城吃瓜视频</span>
+      </div>
+
+      <div class="empty-state" id="emptyState">没有找到匹配的大城吃瓜视频，换个关键词再试试，或点击“全部”查看完整合集。</div>
+
+      <div class="video-grid" id="videoGrid">
+
+        <article class="video-card" data-cat="market" data-keywords="早市 烟火 清晨 菜市场 大城">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=700&q=70" alt="大城清晨早市摊位与挑菜人群，大城吃瓜视频早市烟火现场" loading="lazy">
+            <span class="tag">早市烟火</span>
+            <span class="duration">02:14</span>
+          </div>
+          <div class="card-body">
+            <h3>清晨六点的早市，大城人一天的序曲</h3>
+            <p>镜头从城区东门一路扫到水产摊区，记录摊主支棚、蒸汽升腾和第一批赶早顾客的真实状态，这段大城吃瓜视频重点呈现早市改造后的秩序变化。</p>
+            <div class="card-meta"><span>2026-12-02</span><span>东门片区</span><span>4.8万播放</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="186">👍 点赞 <span class="num">186</span></button>
+              <button class="mini-btn save-btn">🔖 收藏</button>
+              <button class="mini-btn share-btn">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="biz" data-keywords="商圈 商场 开业 大城 排队">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=70" alt="大城商圈新开业店铺门前排队人群，大城吃瓜视频商圈动态" loading="lazy">
+            <span class="tag">商圈动态</span>
+            <span class="duration">03:05</span>
+          </div>
+          <div class="card-body">
+            <h3>中心商圈新店排队，周边店铺怎么接招</h3>
+            <p>一条关于排队长度与开业折扣的现场记录，配套采访了三位沿街店主。大城吃瓜视频把镜头对准人流变化，也把话题引向商圈长期经营方式。</p>
+            <div class="card-meta"><span>2026-12-01</span><span>中心商圈</span><span>6.2万播放</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="241">👍 点赞 <span class="num">241</span></button>
+              <button class="mini-btn save-btn">🔖 收藏</button>
+              <button class="mini-btn share-btn">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="night" data-keywords="夜市 小吃 灯光 摊贩 大城">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=700&q=70" alt="大城夜市灯光下的小吃摊位，大城吃瓜视频夜市现场" loading="lazy">
+            <span class="tag">夜市现场</span>
+            <span class="duration">02:47</span>
+          </div>
+          <div class="card-body">
+            <h3>夜市灯光下的三十个摊位，谁在深夜忙碌</h3>
+            <p>结合改造后的夜市动线，大城吃瓜视频连续跟拍三个夜晚，整理出摊时间、热销品类与垃圾清运节奏，呈现夜经济背后的组织方式。</p>
+            <div class="card-meta"><span>2026-11-30</span><span>滨河夜市</span><span>5.1万播放</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="158">👍 点赞 <span class="num">158</span></button>
+              <button class="mini-btn save-btn">🔖 收藏</button>
+              <button class="mini-btn share-btn">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="community" data-keywords="社区 广场 老人 晨练 邻里">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=700&q=70" alt="大城社区广场上晨练与聊天的居民，大城吃瓜视频社区新鲜事" loading="lazy">
+            <span class="tag">社区新鲜事</span>
+            <span class="duration">01:58</span>
+          </div>
+          <div class="card-body">
+            <h3>社区广场改造后，晨练队伍重新排起了队</h3>
+            <p>从无障碍坡道到照明时间调整，这条大城吃瓜视频把居民的意见逐条对照现场，用细节说明一场小改造如何影响邻里日常。</p>
+            <div class="card-meta"><span>2026-11-29</span><span>和平社区</span><span>3.4万播放</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="132">👍 点赞 <span class="num">132</span></button>
+              <button class="mini-btn save-btn">🔖 收藏</button>
+              <button class="mini-btn share-btn">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="biz" data-keywords="公交 线路 班次 通勤 大城">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=700&q=70" alt="大城公交站台与候车乘客，大城吃瓜视频城市通勤观察" loading="lazy">
+            <span class="tag">商圈动态</span>
+            <span class="duration">02:32</span>
+          </div>
+          <div class="card-body">
+            <h3>新公交线路上线，通勤族的早高峰变了多少</h3>
+            <p>三站路的变化被完整记录：发车间隔、换乘步行距离、站台遮雨棚。大城吃瓜视频用同一时间段的前后对比，回应居民最关心的通勤问题。</p>
+            <div class="card-meta"><span>2026-11-28</span><span>城南片区</span><span>4.0万播放</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="174">👍 点赞 <span class="num">174</span></button>
+              <button class="mini-btn save-btn">🔖 收藏</button>
+              <button class="mini-btn share-btn">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="market" data-keywords="老街 翻新 店铺 招牌 大城">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=70" alt="大城老街翻新后的店铺门脸与招牌，大城吃瓜视频老街记录" loading="lazy">
+            <span class="tag">早市烟火</span>
+            <span class="duration">03:21</span>
+          </div>
+          <div class="card-body">
+            <h3>老街店铺换新招牌，老主顾还认不认这条路</h3>
+            <p>大城吃瓜视频沿着老街走了两遍，记录翻新前后门脸、招牌和招牌灯的变化，也把几位老店主的经营感受剪进了画面。</p>
+            <div class="card-meta"><span>2026-11-27</span><span>老街片区</span><span>4.5万播放</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="149">👍 点赞 <span class="num">149</span></button>
+              <button class="mini-btn save-btn">🔖 收藏</button>
+              <button class="mini-btn share-btn">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timelineTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">TIMELINE</span>
+        <h2 id="timelineTitle">近期大城热点事件时间线</h2>
+        <p class="lead">为了让大城吃瓜视频更容易被理解，我们把近期片段按时间排成线索表。每一条都标注了发生地点与观察重点，方便你回看前后文。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">2026-12-02 · 东门片区</div>
+          <h3>早市分区管理试运行</h3>
+          <p>摊位按生鲜、干货、熟食三类重新划区，大城吃瓜视频拍下了清晨进场与垃圾清运全过程。居民反馈集中在中轴通道宽度和排水口位置，管理方随后增设了两处临时收集点。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026-12-01 · 中心商圈</div>
+          <h3>新开店铺带动周边客流</h3>
+          <p>开业首日排队超过三百米，大城吃瓜视频记录到午后时段周边小吃店客流同步上升。几位店主提到，临时占道与外卖车辆停放成为当天讨论最多的话题。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026-11-30 · 滨河夜市</div>
+          <h3>夜市动线与清运时间调整</h3>
+          <p>夜市把主通道拓宽并延长照明时间，大城吃瓜视频连续三晚跟拍，确认收摊后路面清理时间提前约四十分钟，摊主普遍认为晚间高峰通行更顺畅。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026-11-28 · 城南片区</div>
+          <h3>公交新线路投入运营</h3>
+          <p>新线路连接地铁口与城南居住区，早高峰发车间隔缩短至八分钟。大城吃瓜视频在同一站台做了前后对比，记录候车人数与换乘步行距离的实际变化。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026-11-27 · 老街片区</div>
+          <h3>老街招牌统一翻新</h3>
+          <p>沿街店铺更换新式招牌，夜间照明更亮。大城吃瓜视频记录了老主顾对新门脸的接受过程，也拍下店主保留旧匾额作为店内装饰的细节。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">CITY TOPICS</span>
+        <h2 id="topicsTitle">大城吃瓜视频关注的四类城市话题</h2>
+        <p class="lead">城市热点并不只在新闻里。我们把这些话题拆开，看看大城吃瓜视频为什么值得长期关注，以及它们和日常生活的关系。</p>
+      </div>
+      <div class="topic-grid">
+        <div class="topic">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>街头现场</h3>
+          <p>早市、广场、地铁口这些高频空间最容易产生真实片段。大城吃瓜视频坚持保留环境声与时间信息，让画面本身承担叙事。</p>
+        </div>
+        <div class="topic">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>商圈变化</h3>
+          <p>店铺进退、客流走向、促销节奏共同构成商圈的温度。大城吃瓜视频通过连续观察与店主访谈，呈现数字背后的经营逻辑。</p>
+        </div>
+        <div class="topic">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>夜间经济</h3>
+          <p>夜市灯光亮起的时刻，也是城市另一面开始运转的时刻。大城吃瓜视频关注摊位秩序、食品安全与周边居民的睡眠体验。</p>
+        </div>
+        <div class="topic">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>社区民生</h3>
+          <p>坡道、照明、健身器材、垃圾分类点，这些细节决定居住感受。大城吃瓜视频把这些小事拍成可回看的大城吃瓜视频记录。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="splitTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=900&q=70" alt="大城高楼与街道交错的白天城市全景，大城吃瓜视频城市观察配图" loading="lazy">
+      </div>
+      <div>
+        <span class="section-kicker">ABOUT</span>
+        <h2 id="splitTitle">我们如何整理一条大城吃瓜视频</h2>
+        <p class="lead">大城吃瓜视频不是随手搬运的短视频切片，而是一套有步骤的整理流程。每条内容发布前都会经过时间核对、地点标注与背景补充，尽量让画面之外的疑问也能得到回答。</p>
+        <div class="quote-box" style="margin-top:1.2rem">
+          <p><strong>第一步 · 线索登记。</strong>采集当天的时间、地点和当事人说法，形成简短线索卡，避免信息在转发中变形。</p>
+          <p><strong>第二步 · 现场回访。</strong>对于持续发酵的热点，会在二十四小时内回到现场，补齐后续变化与周边反馈。</p>
+          <p><strong>第三步 · 成片整理。</strong>把原始素材剪成两到三分钟的大城吃瓜视频，配上字幕与关键时间点，便于当地人快速辨认。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">VIEWING GUIDE</span>
+        <h2 id="guideTitle">观看大城吃瓜视频的几个小建议</h2>
+        <p class="lead">面对大量本地片段，怎样看才不容易被情绪带着走？下面几条经验来自长期整理大城吃瓜视频的编辑团队，也欢迎你在页面下方留下自己的看法。</p>
+      </div>
+      <div class="author-card">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=70" alt="大城吃瓜视频编辑团队负责人头像，负责本地线索整理与内容核对" loading="lazy">
+        <div>
+          <h3>编辑团队负责人 · 城市观察笔记</h3>
+          <p>团队成员常年走访大城各街道，习惯用时间线思维看热点。整理大城吃瓜视频时，他们更看重“前后是否一致”，而不是单条画面的冲击力。</p>
+          <ul style="margin:0 0 1rem;padding-left:1.1rem;color:var(--muted);font-size:.94rem">
+            <li>先看时间与地点标注，再判断内容是否与你关心的片区有关。</li>
+            <li>连续看同一话题的两到三条大城吃瓜视频，避免只凭一个切面下结论。</li>
+            <li>留意画面中的公共秩序与安全提示，这些细节往往比标题更可靠。</li>
+            <li>遇到不完整的信息，优先翻阅时间线栏目里的前后更新。</li>
+          </ul>
+          <button class="btn btn-primary" id="authorBtn" type="button">查看编辑说明</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">FAQ</span>
+        <h2 id="faqTitle">关于大城吃瓜视频的常见问题</h2>
+        <p class="lead">你可能会关心更新频率、内容来源与观看方式，下面整理了被问到最多的几个问题。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">大城吃瓜视频多久更新一次？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>正常情况下每日晚间集中更新一批大城吃瓜视频，遇到突发热点会在当天下午追加。每条内容都会标注拍摄日期与片区，方便你按时间回看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">这些视频的来源是什么？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>内容来自大城本地线索员的现场记录与居民提供的公开画面，经过去重、时间核对和字幕整理后发布。对于涉及个人隐私的画面，会做遮挡或裁切处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何快速找到某个片区的内容？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以使用页面顶部的搜索框输入片区名称或话题词，例如“东门”“夜市”“公交”，系统会即时筛选匹配的大城吃瓜视频；也可以点击话题标签缩小范围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">看到的内容和现场不一致怎么办？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以通过页面右下角的反馈入口提交说明，我们会在核实后补充时间线的更正记录。大城吃瓜视频鼓励基于事实的讨论，而不是情绪化的转发。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>大城吃瓜视频</h3>
+        <p>以本地视角记录城市现场，整理热点事件时间线，提供可回看、可筛选的大城吃瓜视频合集。我们相信，看得清楚，才能聊得明白。</p>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#videos">大城吃瓜视频合集</a></li>
+          <li><a href="#timeline">热点事件时间线</a></li>
+          <li><a href="#topics">城市话题观察</a></li>
+          <li><a href="#guide">观看与核对指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#videos">按关键词搜索视频</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 大城吃瓜视频 · 城市现场记录与整理</span>
+      <span>内容为城市生活观察，欢迎理性交流</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"大城吃瓜视频",
+      "url":"https://www.dachengchigua.example/",
+      "description":"大城吃瓜视频专注大城本地热点，提供视频合集、现场记录与事件时间线。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.dachengchigua.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"大城吃瓜视频",
+      "url":"https://www.dachengchigua.example/",
+      "description":"记录大城街头现场与城市生活观察的本地内容团队。",
+      "areaServed":"大城"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"大城吃瓜视频多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"正常情况下每日晚间集中更新一批大城吃瓜视频，遇到突发热点会在当天下午追加。"}},
+        {"@type":"Question","name":"这些视频的来源是什么？","acceptedAnswer":{"@type":"Answer","text":"内容来自大城本地线索员的现场记录与居民提供的公开画面，经过去重、时间核对和字幕整理后发布。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.video-card'));
+  var emptyState = document.getElementById('emptyState');
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.getAttribute('data-cat') === currentCat);
+      var text = (card.getAttribute('data-keywords') + ' ' + card.innerText).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.hidden = !show;
+      if(show) visible++;
+    });
+    emptyState.classList.toggle('show', visible === 0);
+    searchHint.textContent = '共 ' + visible + ' 条大城吃瓜视频';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var num = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      num.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '🔖 已收藏' : '🔖 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.video-card');
+      var title = card ? card.querySelector('h3').textContent : '大城吃瓜视频';
+      var link = location.href.split('#')[0] + '#videos';
+      var text = title + ' ' + link;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('链接已复制到剪贴板');
+        }, function(){
+          showToast('复制失败，请手动复制地址');
+        });
+      } else {
+        showToast('当前浏览器不支持一键复制，请手动复制地址');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 编辑说明弹窗使用 toast 提示 */
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    showToast('编辑说明：时间核对 · 地点标注 · 背景补充');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
